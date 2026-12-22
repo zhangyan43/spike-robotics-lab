@@ -1,0 +1,10 @@
+{
+  "name": "SPIKE Robotics Lab",
+  "short_name": "SPIKE Lab",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#081b32",
+  "theme_color": "#081b32",
+  "orientation": "landscape"
+}
